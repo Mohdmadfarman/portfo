@@ -8,10 +8,10 @@ import { FaHtml5, FaCss3, FaJs, FaReact, FaPython, FaBootstrap, FaDatabase } fro
 import Skills from "./Skills";
 import Pro from "./Pro";
 // images
-import Img1 from "../assets/wp1917119-netflix-wallpapers.jpg";
+import Img1 from "../assets/imdb.jpg";
 import Img2 from '../assets/weather.jpg';
 import Img3 from "../assets/currency.jpg";
-import Img4 from '../assets/pp.png';
+import Img4 from '../assets/password.png';
 
 // Skills data
 const skill = [
@@ -68,8 +68,8 @@ function Work() {
         <section id="work" className="section text-black py-12">
             <div className="container mx-auto">
                 {/* Section Title */}
-                <div className="text-center mb-1 mt-14">
-                    <h2 className="md: text-3xl text-pink-600 font-semibold mb-1 mt-8 pb-2 sm:text-3xl mobile:text-[23px]">My Latest Work & Skills</h2>
+                <div className="text-center mb-1 mt-4">
+                    <h2 className="md: text-3xl text-pink-600 font-semibold mb-1  pb-2 sm:text-3xl mobile:text-[23px]">My Latest Work & Skills</h2>
                     <div className="flex justify-center items-center">
                         <div className="w-[600px] h-[3px] bg-yellow-400 text-center mb-3"></div>
                     </div>
@@ -118,32 +118,32 @@ function Work() {
 
                 {/* Projects */}
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-3 mb-8">
-                    {projects.map((project) => (
-                        <motion.a
-                            key={project.id}
-                            variants={fadeIn('right', 0.3)}
-                            initial="hidden"
-                            whileInView={animationDone ? "show" : "hidden"}
-                            viewport={{ once: true, amount: 0.7 }}
-                            href={project.link}
-                            target="_blank"
-                            className="relative group w-full h-38 lg:h-40 overflow-hidden rounded-lg shadow-lg border-2 border-white"
-                        >
-                            <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-70 transition-opacity"></div>
-                            <img
-                                src={project.image}
-                                alt={project.title}
-                                className="w-full h-full object-cover group-hover:scale-110 group-hover:blur-sm transition-all duration-1000 ease-in-out"
-                            />
-                            {/* title */}
-                            <div className="absolute bottom-0 p-4 text-[white] font-bold">
-                                <h3 className="text-2xl opacity-0 group-hover:opacity-100 group-hover:translate-y-0 translate-y-full transition-all duration-1000 ease-in-out">
-                                    {project.title}
-                                </h3>
-                            </div>
-                        </motion.a>
-                    ))}
-                </div>
+      {projects.map((project) => (
+        <motion.a
+          key={project.id}
+          variants={fadeIn('left')}
+          initial="hidden"
+          whileInView={animationDone ? "show" : "hidden"}
+          viewport={{ once: true, amount: 0.7 }}
+          href={project.link}
+          target="_blank"
+          className="relative group w-full h-[150px] md:h-[160px] lg:h-[160px] overflow-hidden rounded-lg shadow-lg border-2 border-white"
+        >
+          <div className="absolute inset-0 bg-black opacity-0 group-hover:opacity-70 transition-opacity"></div>
+          <img
+            src={project.image}
+            alt={project.title}
+            className="w-full h-full object-cover group-hover:scale-110 group-hover:blur-sm transition-all duration-300 ease-in-out"
+          />
+          {/* Title */}
+          <div className="absolute bottom-0 p-2 text-white font-bold">
+            <h3 className="text-sm md:text-lg lg:text-xl opacity-0 group-hover:opacity-100 group-hover:translate-y-0 translate-y-full transition-all duration-300 ease-in-out">
+              {project.title}
+            </h3>
+          </div>
+        </motion.a>
+      ))}
+    </div>
             </div>
         </section>
     );

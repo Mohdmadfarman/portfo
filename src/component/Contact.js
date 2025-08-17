@@ -61,8 +61,8 @@ function Contact() {
                             e.preventDefault();
                         }} className="lg:w-[440px] border rounded-2xl flex flex-col gap-y-8 p-4 h-[500px] items-start pt-14 sm:mt-6 mobile:mt-10"
                     >
-                        <input className="bg-transparent border-b py-3 outline-none w-full placeholder:text-white focus:border-black transition-all md:text-2xl font-light sm:text-xl mobile:text-[15px]" type="email" placeholder="Your Username" />
-                        <input className="bg-transparent border-b py-3 outline-none w-full placeholder:text-white focus:border-black transition-all md: text-2xl font-light sm:text-xl mobile:text-[15px]" type="email" placeholder="Your email" />
+                        <input className="bg-transparent border-b py-3 outline-none w-full placeholder:text-white focus:border-black transition-all md:text-2xl font-light sm:text-xl mobile:placeholder:text-[21px]" type="email" placeholder="Your Username" />
+                        <input className="bg-transparent border-b py-3 outline-none w-full placeholder:text-white focus:border-black transition-all md: text-2xl font-light sm:text-xl mobile:text-[15px] " type="email" placeholder="Your email" />
                         <textarea className="bg-transparent border-b py-3 outline-none w-full placeholder:text-white focus:border-black transition-all resize-none mb-12 md: text-2xl font-light sm:text-xl mobile:text-[15px]" placeholder="Your message"></textarea>
                         <button className="btn btn-lg bg-pink-600 md: text-2xl font-light sm:text-xl mobile:text-[15px]">Send message</button>
                     </motion.form>

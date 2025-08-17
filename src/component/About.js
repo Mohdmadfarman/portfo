@@ -3,7 +3,7 @@ import CountUp from "react-countup";
 import { useInView } from 'react-intersection-observer';
 import { motion } from "framer-motion";
 import { fadeIn } from "../variants";
-import img from "../assets/port_LE_auto_x2-01[2].png";
+import img from "../assets/second.png";
 
 function About() {
     const [ref, inView] = useInView({
@@ -31,7 +31,7 @@ function About() {
                         whileInView={animationDone ? 'show' : 'hidden'}
                         viewport={{ once: true, amount: 0.7 }}
                         id="im"
-                        className="block w-full sm:w-auto sm:h-[400px] md:h-[400px] mobile:h-[300px]"
+                        className="block w-full sm:w-auto sm:h-[400px] md:h-[400px] mobile:h-[200px]"
                         src={img}
                         alt="About me"
                     />
@@ -75,15 +75,15 @@ function About() {
                     <div className="mt-6 flex flex-col md:flex-row gap-4 sm:flex justify-start items-center">
                         <div className="text-[30px] font-tertiary text-gradient mb-2 text-center">
                             {inView && animationDone ? <CountUp start={0} end={1} duration={6} /> : null}
-                            <div className="font-primary text-[20px] tracking-[2px]">
+                            <div className="font-primary md:text-[20px] sm:text-[17px] tracking-[2px] mobile:text-[15px]">
                                 Years of <br />
                                 Experience
                             </div>
                         </div>
                         {/* Second */}
-                        <div className="text-[30px] font-tertiary text-gradient mb-2 text-center sm:text-[40px]">
-                            {inView && animationDone ? <CountUp start={0} end={5} duration={6} /> : null}
-                            <div className="font-primary text-[20px] tracking-[2px]">
+                        <div className="text-[30px] font-tertiary text-gradient mb-2 text-center sm:text-[30px]">
+                            {inView && animationDone ? <CountUp start={0} end={4} duration={6} /> : null}
+                            <div className="font-primary text-[20px]md:text-[20px] sm:text-[17px] tracking-[2px] mobile:text-[15px]">
                                 Projects <br />
                                 Completed
                             </div>
@@ -91,7 +91,7 @@ function About() {
                         {/* Third */}
                         <div className="text-[30px] font-tertiary text-gradient mb-2 text-center">
                             {inView && animationDone ? <CountUp start={0} end={8} duration={6} /> : null}
-                            <div className="font-primary text-[20px] tracking-[2px]">
+                            <div className="font-primary text-[20px] md:text-[20px] sm:text-[17px] tracking-[2px] mobile:text-[15px]">
                                 Number of <br />
                                 Skills
                             </div>
@@ -114,7 +114,7 @@ function About() {
                             whileInView={animationDone ? 'show' : 'hidden'}
                             viewport={{ once: true, amount: 0.7 }}
                             href="#"
-                            className="text-gradient btn-link text-2xl z-50 relative"
+                            className="text-gradient btn-link text-2xl z-50 relative  md: mt-0 sm:mt-0 mobile:mt-10"
                         >
                             My Portfolio
                         </motion.a>
